@@ -27,5 +27,5 @@ I am always open to learning, sharing knowledge, and connecting with people who 
 
 🤝 **Let's connect and grow together!**
 
-🌐 **Check out my Live Portfolio:** [Visit Nitesh Kumar's Portfolio](https://github.io)
+🌐 **Check out my Live Portfolio:** [Visit Nitesh Kumar's Portfolio](https://knitesh05.github.io/Portfolio/)
 
